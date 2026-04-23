@@ -1,0 +1,214 @@
+export default function ResumeWebsiteBakbergenov() {
+  const skills = [
+    "Техническая эксплуатация оборудования",
+    "Диагностика и устранение неисправностей",
+    "Чтение технической документации и схем",
+    "Контроль качества и соблюдение регламентов",
+    "Работа с измерительными приборами",
+    "Планово-предупредительное обслуживание",
+    "Подготовка технических отчетов",
+    "Охрана труда и техника безопасности",
+  ];
+
+  const experience = [
+    {
+      title: "Инженер",
+      company: "Название организации",
+      period: "2023 — настоящее время",
+      points: [
+        "Обеспечение стабильной работы оборудования и инженерных систем на объекте.",
+        "Проведение диагностики, технического обслуживания и устранения неисправностей.",
+        "Контроль соблюдения эксплуатационных норм, технических регламентов и требований безопасности.",
+        "Подготовка технической документации, отчетов и рекомендаций по повышению надежности оборудования.",
+      ],
+    },
+    {
+      title: "Учебно-практическая деятельность",
+      company: "Технические и производственные проекты",
+      period: "2021 — 2023",
+      points: [
+        "Участие в инженерных и производственных задачах, связанных с эксплуатацией оборудования.",
+        "Изучение процессов технического контроля, диагностики и профилактического обслуживания.",
+        "Работа с чертежами, схемами и нормативно-технической документацией.",
+        "Получение практических навыков по организации безопасной и бесперебойной работы технических систем.",
+      ],
+    },
+  ];
+
+  const projects = [
+    {
+      name: "Техническое обслуживание оборудования",
+      description:
+        "Комплекс работ по поддержанию исправного состояния инженерного и производственного оборудования, включая диагностику и профилактику отказов.",
+    },
+    {
+      name: "Оптимизация эксплуатационных процессов",
+      description:
+        "Анализ технического состояния оборудования и выработка рекомендаций по повышению надежности, эффективности и безопасности эксплуатации.",
+    },
+    {
+      name: "Ведение технической документации",
+      description:
+        "Подготовка отчетов, журналов обслуживания, дефектных ведомостей и других документов, необходимых для сопровождения инженерной деятельности.",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-slate-100">
+      <header className="border-b border-slate-800 bg-slate-900/80 backdrop-blur">
+        <div className="mx-auto max-w-6xl px-6 py-16 md:py-24">
+          <div className="grid gap-10 lg:grid-cols-[1.5fr_0.9fr] lg:items-center">
+            <div>
+              <p className="mb-4 text-sm uppercase tracking-[0.35em] text-amber-400">
+                Resume / Engineer Portfolio
+              </p>
+              <h1 className="text-4xl font-bold tracking-tight md:text-6xl">
+                Бакбергенов Бауыржан
+              </h1>
+              <p className="mt-6 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">
+                Инженер, ориентированный на надежную эксплуатацию технических систем,
+                контроль состояния оборудования и обеспечение бесперебойной работы
+                производственных и инженерных процессов.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a
+                  href="#projects"
+                  className="rounded-2xl bg-amber-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:scale-[1.02]"
+                >
+                  Проекты
+                </a>
+                <a
+                  href="#contacts"
+                  className="rounded-2xl border border-slate-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
+                >
+                  Контакты
+                </a>
+              </div>
+            </div>
+
+            <div className="rounded-3xl border border-slate-800 bg-slate-900 p-6 shadow-2xl">
+              <h2 className="text-xl font-semibold">Профиль</h2>
+              <div className="mt-5 space-y-4 text-sm text-slate-300">
+                <div>
+                  <p className="text-slate-500">Специальность</p>
+                  <p>Инженер</p>
+                </div>
+                <div>
+                  <p className="text-slate-500">Ключевая область</p>
+                  <p>Эксплуатация, диагностика, обслуживание оборудования</p>
+                </div>
+                <div>
+                  <p className="text-slate-500">Сильные стороны</p>
+                  <p>Ответственность, техническое мышление, контроль качества</p>
+                </div>
+                <div>
+                  <p className="text-slate-500">Формат работы</p>
+                  <p>Полная занятость / проектная работа</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main className="mx-auto max-w-6xl px-6 py-14">
+        <section className="grid gap-6 lg:grid-cols-3">
+          <div className="rounded-3xl border border-slate-800 bg-slate-900 p-6 shadow-xl lg:col-span-1">
+            <h3 className="text-lg font-semibold">О специалисте</h3>
+            <p className="mt-4 text-sm leading-7 text-slate-300">
+              Специалист инженерного профиля с практическим подходом к решению
+              технических задач. Основное внимание уделяется поддержанию работоспособности
+              оборудования, предотвращению отказов, соблюдению норм безопасности и
+              качественному документированию выполненных работ.
+            </p>
+          </div>
+
+          <div className="rounded-3xl border border-slate-800 bg-slate-900 p-6 shadow-xl lg:col-span-2">
+            <h3 className="text-lg font-semibold">Ключевые навыки</h3>
+            <div className="mt-4 flex flex-wrap gap-3">
+              {skills.map((skill) => (
+                <span
+                  key={skill}
+                  className="rounded-full border border-amber-400/20 bg-amber-400/10 px-4 py-2 text-sm text-amber-100"
+                >
+                  {skill}
+                </span>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="mt-14" id="experience">
+          <h2 className="text-2xl font-bold">Опыт работы</h2>
+          <div className="mt-6 grid gap-6">
+            {experience.map((item) => (
+              <div
+                key={item.title}
+                className="rounded-3xl border border-slate-800 bg-slate-900 p-6 shadow-xl"
+              >
+                <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+                  <div>
+                    <h3 className="text-xl font-semibold">{item.title}</h3>
+                    <p className="text-slate-400">{item.company}</p>
+                  </div>
+                  <span className="rounded-full border border-slate-700 px-3 py-1 text-sm text-slate-300">
+                    {item.period}
+                  </span>
+                </div>
+                <ul className="mt-4 space-y-3 text-sm leading-7 text-slate-300">
+                  {item.points.map((point) => (
+                    <li key={point}>• {point}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-14" id="projects">
+          <h2 className="text-2xl font-bold">Основные направления работы</h2>
+          <div className="mt-6 grid gap-6 md:grid-cols-3">
+            {projects.map((project) => (
+              <div
+                key={project.name}
+                className="rounded-3xl border border-slate-800 bg-slate-900 p-6 shadow-xl transition hover:-translate-y-1"
+              >
+                <h3 className="text-lg font-semibold">{project.name}</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-300">
+                  {project.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-14 grid gap-6 md:grid-cols-2">
+          <div className="rounded-3xl border border-slate-800 bg-slate-900 p-6 shadow-xl">
+            <h2 className="text-2xl font-bold">Образование</h2>
+            <p className="mt-4 text-sm leading-7 text-slate-300">
+              Высшее или среднее специальное техническое образование по инженерному
+              направлению. Здесь можно указать учебное заведение, специальность,
+              годы обучения и дополнительные курсы повышения квалификации.
+            </p>
+          </div>
+
+          <div className="rounded-3xl border border-slate-800 bg-slate-900 p-6 shadow-xl" id="contacts">
+            <h2 className="text-2xl font-bold">Контакты</h2>
+            <div className="mt-4 space-y-3 text-sm text-slate-300">
+              <p>Email: yourmail@example.com</p>
+              <p>Телефон: +7 (___) ___-__-__</p>
+              <p>Город: Казахстан</p>
+              <p>Дополнительно: готовность к выездам / сменной работе / командировкам</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="border-t border-slate-800 bg-slate-900">
+        <div className="mx-auto max-w-6xl px-6 py-6 text-sm text-slate-400">
+          © 2026 Бакбергенов Бауыржан. Персональный сайт-резюме.
+        </div>
+      </footer>
+    </div>
+  );
+}
